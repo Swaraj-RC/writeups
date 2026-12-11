@@ -6,9 +6,9 @@
 |---|---|
 | **Target** | `10.48.155.240` |
 | **Classification** | CTF / Training Lab (TryHackMe) |
-| **Difficulty** | Medium |
-| **Date** | _add date_ |
-| **Tester** | _your name / handle_ |
+| **Difficulty** | Easy |
+| **Date** | 11-12-2026 |
+| **Tester** | B4nd1tZ3r0 |
 | **Status** | ✅ Fully compromised — root access achieved |
 
 ```text
